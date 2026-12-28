@@ -93,7 +93,7 @@ h1,h2,h3{font-family:var(--disp);font-weight:700;margin:0;line-height:1.05;text-
 .ov{position:fixed;inset:0;z-index:70;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:18px 14px;background:#050817d6;animation:ovin .22s;overflow:auto}@keyframes ovin{from{opacity:0}}
 .ov h2{font-size:clamp(25px,7vw,38px);color:#fff1c8;text-align:center;text-shadow:0 2px 10px #000}.ov p{margin:0;text-align:center;max-width:46ch;font-size:18px}
 .lup{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 10px;max-width:820px;padding:18px 0;background:repeating-linear-gradient(#f3d58a22 0 1px,transparent 1px 34px)}.lup .card{--w:min(26vw,17.5vh,150px);cursor:pointer;transition:transform .18s}.lup .card:active{transform:scale(1.06)}.lup .seen{position:absolute;left:50%;top:-4%;translate:-50% 0;padding:2cqw 6cqw;font:700 9cqw/1 var(--body);background:var(--sand);color:#2a1604;border-radius:6cqw;border:1px solid #2a1604;white-space:nowrap}
-.cty{display:flex;gap:14px;justify-content:center;width:100%;max-width:640px}.cty button{position:relative;flex:1 1 0;max-width:280px;aspect-ratio:3/4.3;border-radius:16px;overflow:hidden;border:3px solid var(--brassl);box-shadow:0 0 0 3px #05060c,0 12px 28px #000c;background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:flex-end;text-align:left;transition:transform .18s}.cty button:active{transform:scale(1.04)}.cty div{padding:44px 13px 13px;background:linear-gradient(transparent,#05081af0 36%)}.cty b{display:block;font:700 27px/1 var(--disp);color:#fff1c8}.cty i{display:block;font:600 16px/1.1 var(--body);font-style:normal;color:var(--sand);margin:4px 0 5px}.cty span{display:block;font-size:17px;line-height:1.15}
+.cty{display:flex;gap:14px;justify-content:center;width:100%;max-width:640px}.cty button{position:relative;flex:1 1 0;max-width:min(280px,46vh);aspect-ratio:3/4.3;border-radius:16px;overflow:hidden;border:3px solid var(--brassl);box-shadow:0 0 0 3px #05060c,0 12px 28px #000c;background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:flex-end;text-align:left;transition:transform .18s}.cty button:active{transform:scale(1.04)}.cty div{padding:44px 13px 13px;background:linear-gradient(transparent,#05081af0 36%)}.cty b{display:block;font:700 27px/1 var(--disp);color:#fff1c8}.cty i{display:block;font:600 16px/1.1 var(--body);font-style:normal;color:var(--sand);margin:4px 0 5px}.cty span{display:block;font-size:17px;line-height:1.15}
 .tls{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}.tls .btn{min-width:150px}
 .zm{perspective:900px}.zm .card{--w:min(76vw,44vh,330px);transform-style:preserve-3d;transition:transform .12s}.kw{max-width:42ch;text-align:center;color:#e6dcc4}.kw em{font-style:normal;color:var(--sand);font-weight:600}
 .lore{font-size:18px!important;color:#cfc6ae;font-family:var(--disp)}
@@ -106,6 +106,12 @@ h1,h2,h3{font-family:var(--disp);font-weight:700;margin:0;line-height:1.05;text-
 #net{position:fixed;left:50%;top:46px;translate:-50% 0;z-index:80;padding:9px 18px;border-radius:20px;background:#7a1424;border:1px solid #ffb0a8;font-weight:600;box-shadow:0 6px 18px #000a}#net:empty{display:none}
 .plr{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:10px;background:#05091a99;font-size:19px}.plr i{width:12px;height:12px;border-radius:50%;background:var(--jade)}
 .code{font:700 clamp(52px,17vw,88px)/1 var(--disp);letter-spacing:.12em;text-indent:.12em;text-align:center;color:#fff1c8;text-shadow:0 0 30px #ffb84a88;user-select:text;-webkit-user-select:text}
+@media (min-height:481px) and (max-width:700px){body:has(#tut) .ov.pend{justify-content:flex-start;padding-top:46px;gap:8px}}
+#tut{position:fixed;inset:0;z-index:75;pointer-events:none}#tdim{position:absolute;inset:0;width:100%;height:100%;transition:opacity .25s}#tdim .rg rect{fill:none;stroke:#ffd98a;stroke-width:3;animation:tring 1s ease-in-out infinite alternate}@keyframes tring{from{stroke-opacity:.35}}
+#tut.hid>*{opacity:0!important;pointer-events:none!important}#tut.nodim #tdim{opacity:0}#tblock{position:absolute;inset:0;pointer-events:auto}#tut.hid #tblock{pointer-events:auto!important}#tfin{position:absolute;left:0;top:0;width:40px;height:48px;opacity:0;filter:drop-shadow(0 4px 6px #000a)}
+@media (max-height:480px){#tbox{font-size:16px!important;padding:8px 12px 4px!important;width:min(56vw,460px)!important}#tbox.top,#tbox.mid{top:6px!important}#tbox.city{left:8px!important;translate:0 0!important;width:23vw!important}}
+#tbox{position:absolute;left:50%;translate:-50% 0;width:min(94vw,460px);padding:14px 16px 10px;pointer-events:auto;background:linear-gradient(#1a2a60f7,#0c1436f7);border:2px solid var(--brassl);border-radius:14px;box-shadow:0 0 0 3px #05060c,0 14px 34px #000c;font-size:18px;line-height:1.25}#tbox p{margin:0 0 8px}#tbox b{color:#ffe9a8;font-weight:600}#tbox .do{font:700 20px/1.15 var(--disp);color:var(--sand)}#tbox:empty{display:none}
+#tbox .tf{display:flex;align-items:center;gap:10px;min-height:44px}#tbox .tf span{color:#c9bf9f;font-size:16px;margin-right:auto}#tbox .btn{min-height:44px;padding:6px 20px}#tbox .link{font-size:16px;padding:8px}#tbox.top{top:calc(48px + env(safe-area-inset-top))}#tbox.mid{top:30%}#tbox.low{bottom:calc(14px + env(safe-area-inset-bottom))}#tbox.base{bottom:calc(10px + env(safe-area-inset-bottom))}
 @media (min-width:900px){#stat{font-size:23px;text-align:center}.nmw b{font-size:18px;max-width:190px}.plq{height:48px}.lf{font-size:27px}#medal span{font-size:18px}}
 @media (prefers-reduced-motion:reduce){*,*:after{animation-duration:.01s!important;animation-iteration-count:1!important;transition-duration:.01s!important}}
 </style></head><body><div id="bg"><i></i><i></i></div><div id="app"></div><canvas id="fx"></canvas><div id="net" role="status"></div>
@@ -382,14 +388,14 @@ const setBg=k=>{const b=$("#bg"),on=$("i.on",b),n=$$("i",b).find(x=>x!=on);n.sty
 const store={get(k){try{return JSON.parse(localStorage.getItem("chrono_"+k))}catch{return null}},set(k,v){try{v===null?localStorage.removeItem("chrono_"+k):localStorage.setItem("chrono_"+k,JSON.stringify(v))}catch{}}};
 function menu(){const e=show("menu",`<div class="wrap" style="gap:12px"><div class="hero"><div class="dl"><img alt="" src="${URLS.dial}"><img class="hd" style="inset:auto;height:auto" alt="" src="${URLS.hand}"></div></div><h1 class="title">Chronoception</h1>
   <p class="note" style="text-align:center;font-size:19px">History’s greatest figures are stealing each other’s time. Be the last one with any left.</p>
-  <input class="fld" id="name" maxlength="12" autocomplete="off" placeholder="Your name" aria-label="Your name">
+  ${store.get("tut")?"":'<button class="btn" id="btut">New here? Learn in 3 minutes</button>'}<input class="fld" id="name" maxlength="12" autocomplete="off" placeholder="Your name" aria-label="Your name">
   <div class="line"><button class="btn" id="bh">Host a game</button><button class="btn alt" id="bp">Practice</button></div>
   <div class="line"><input class="fld" id="code" maxlength="4" autocapitalize="characters" autocomplete="off" placeholder="Game code" aria-label="Game code"><button class="btn alt" id="bj">Join game</button></div><p class="note" id="msg" role="status" style="text-align:center;min-height:22px"></p>
-  <div style="display:flex;justify-content:center;gap:18px"><button class="link" id="bhelp">How to play</button><button class="link" id="bgal">All cards</button></div></div>`);
+  <div style="display:flex;justify-content:center;gap:18px">${store.get("tut")?'<button class="link" id="btut">Tutorial</button>':""}<button class="link" id="bhelp">Rules</button><button class="link" id="bgal">All cards</button></div></div>`);
   const h=$(".hero",e);for(const k of["dracula","cleopatra","ransor"])h.append(cardEl(k));
   $("#name").value=store.get("name")||"";const c=new URLSearchParams(location.search).get("join");if(c)$("#code").value=c.toUpperCase().slice(0,4);
   const nm=()=>{const n=esc($("#name").value.trim());store.set("name",n);SND.unlock();return n};
-  $("#bh").onclick=()=>host(nm()||"Host");$("#bj").onclick=()=>join($("#code").value.trim().toUpperCase(),nm()||"Guest");$("#bp").onclick=()=>practice(nm()||"You");$("#bhelp").onclick=help;$("#bgal").onclick=gallery;
+  $("#bh").onclick=()=>host(nm()||"Host");$("#bj").onclick=()=>join($("#code").value.trim().toUpperCase(),nm()||"Guest");$("#bp").onclick=()=>practice(nm()||"You");$("#bhelp").onclick=help;$("#btut").onclick=()=>{SND.unlock();tutorial()};$("#bgal").onclick=gallery;
   const r=store.get("host");if(r&&r.G&&r.G.win===null&&Date.now()-r.at<36e5){const b=el("button","btn alt","Resume your hosted game "+r.code);b.onclick=()=>{SND.unlock();resumeHost(r)};$("#msg").before(b)}
   const j=store.get("guest");if(j&&Date.now()-j.at<36e5&&!c){const b=el("button","btn alt","Rejoin game "+j.code);b.onclick=()=>{SND.unlock();join(j.code,j.name)};$("#msg").before(b)}}
 const say2=t=>{const m=$("#msg");if(m)m.textContent=t};
@@ -531,18 +537,102 @@ function tapTok(id){if(!S||scr!="game")return;const o=seatOf(id);if(!o)return;co
   const was=sel;sel=null;marks(S,S.turn==S.me);if(was==id&&o.me){}const u=S.p[o.i].board.find(x=>x.id==id);if(u)zoom(u.k,{a:u.a,t:u.t??undefined,note:[u.t==null?"<em>Time hidden.</em> The hourglass shows what this card normally starts with.":"",u.fed?`<em>Fed ${u.fed>1?u.fed+" times":"once"}.</em> It burns on borrowed time.`:"",u.prot?"Made a <em>Protector</em> by King Ludwig.":u.g?"<em>Standing guard</em> until its owner’s next turn.":""].filter(Boolean).join("<br>")})}
 function tapSeat(i){if(!S)return;const o=T.seats[i],P=S.pend&&S.pend.s==S.me?S.pend:null;if(P&&P.kind=="seat"&&P.opts.includes(i))return send({type:"choose",n:P.opts.indexOf(i)});if(sel&&o.plq.classList.contains("can")){const f=sel;sel=null;marks(S,true);return hitWith(f,{seat:i})}if(sel){const r=rect(o.plq);return blocked(r.x,r.y)}const k=S.p[i].known;if(k.length){const z=over(`<h2>In ${S.p[i].name}’s hand</h2><div class="lup" style="background:none"></div><button class="btn alt">Close</button>`,"info");k.forEach(x=>$(".lup",z).append(cardEl(x)));z.onclick=()=>z.remove()}}
 addEventListener("resize",()=>{FX.size();layout()});addEventListener("pointerdown",()=>SND.unlock(),{once:false,passive:true});document.addEventListener("contextmenu",e=>{if(e.target.closest("#game"))e.preventDefault()});
+// ---- the tutorial: a short scripted match played with the real rules
+const TUT={on:false,want:null,run:0,holes:()=>[],drag:null};
+const tHand=k=>$$("#hand .card").find(c=>c.dataset.k==k&&c.style.visibility!="hidden"),tTok=(s,k)=>[...(T.seats[s]?.tok.values()||[])].find(e=>e.dataset.k==k),tPlq=s=>T.seats[s]?.plq;
+const nap=ms=>new Promise(r=>setTimeout(r,ms));
+function tutorial(){
+  const me=++TUT.run;Object.assign(TUT,{on:true,want:null,n:0});NET.solo=true;NET.host=false;NET.me=0;NET.limit=false;NET.seats=[{name:"You"},{name:"Freya",bot:true},{name:"Otto",bot:true}];stopTable();clearTimeout(NET.timer);
+  newGame(["You","Freya","Otto"],[],0);G.loc="munich";
+  const mk=(k,s,o={})=>{const u={id:G.uid++,k,a:C[k].a,t:C[k].t,r:1,age:1,...o};G.p[s].board.push(u);return u};
+  const[a,b,c]=G.p;a.life=12;b.life=15;c.life=18;a.hand=["amundsen","nansen","trooper"];a.deck=["caesar","sheep","newton","curie","joan",...a.deck.slice(5)];b.hand=["leonidas","cleopatra","curie"];b.deck.unshift("newton","harald");c.hand=["spartacus","curie","newton"];c.deck.unshift("galileo");
+  const harald=mk("harald",0,{t:4});mk("dracula",0,{r:0});mk("blaster",1,{t:2});const will=mk("shakespeare",1);crown();G.ev=[];scr="";
+  const w=el("div","",`<svg id="tdim"><defs><mask id="tm"><rect width="100%" height="100%" fill="#fff"/><g></g></mask></defs><rect width="100%" height="100%" fill="#050817" opacity=".68" mask="url(#tm)"/><g class="rg"></g></svg><div id="tblock"></div><svg id="tfin" viewBox="0 0 40 48"><path d="M13 4a4 4 0 0 1 8 0V20l1-1a4 4 0 0 1 6 1 4 4 0 0 1 6 2c3 0 4 2 4 5v7c0 8-5 13-12 13h-3c-5 0-8-2-11-7L3 28c-2-4 3-7 6-4l4 5Z" fill="#fff6dc" stroke="#1a0e04" stroke-width="2.4"/></svg><div id="tbox" role="dialog" aria-live="polite"></div>`);w.id="tut";document.body.append(w);
+  sync();
+  // keep the spotlight on its targets while things move
+  let last="";const draw=()=>{if(TUT.run!=me||!TUT.on)return;const hide=busy||Q.length||!!$(".zm,.info"),over_=!!$(".pend"),H=hide?[]:TUT.holes().filter(Boolean).map(e=>{const r=e.getBoundingClientRect();return[r.left-7,r.top-7,r.width+14,r.height+14]});w.classList.toggle("hid",hide);w.classList.toggle("nodim",over_);
+    const h=H.map(r=>`<rect x="${r[0].toFixed(0)}" y="${r[1].toFixed(0)}" width="${r[2].toFixed(0)}" height="${r[3].toFixed(0)}" rx="16"/>`).join("");if(h!=last){last=h;$("#tm g").innerHTML=h;$("#tdim .rg").innerHTML=h}
+    const f=$("#tfin"),D=TUT.drag&&!hide?TUT.drag():null;if(D&&D[0]&&D[1]&&!TUT.down){const p=rect(D[0]),q=rect(D[1]),t=(performance.now()%2000)/2000,k=t<.15?0:t>.8?1:(t-.15)/.65,e=k*k*(3-2*k);f.style.opacity=t>.9?(1-t)*10:t<.08?t*12:1;f.style.transform=`translate(${p.x+(q.x-p.x)*e-12}px,${p.y+(q.y-p.y)*e-4}px) scale(${t>.15&&t<.8?.9:1})`}else f.style.opacity=0;
+    requestAnimationFrame(draw)};requestAnimationFrame(draw);
+  const settled=async()=>{await nap(60);while((busy||Q.length)&&TUT.run==me)await nap(60);if(TUT.run!=me)throw"stopped"};
+  const N=14,box=$("#tbox");
+  // one step: say something, light something up, then wait for Next or for the right move
+  const step=async(txt,o={})=>{await settled();TUT.n++;TUT.holes=o.at||(()=>[]);TUT.drag=o.drag||null;const move=o.want;box.className=o.pos||"mid";box.innerHTML=`<p>${txt}</p>${o.do?`<p class="do">${o.do}</p>`:""}<div class="tf"><span>${TUT.n} of ${N}</span>${o.end?"":'<button class="link" id="tskip">Leave</button>'}${move||o.end?"":'<button class="btn" id="tnext">Next</button>'}</div>`;if($("#tskip"))$("#tskip").onclick=()=>endTut();$("#tblock").style.display=move?"none":"block";go(box,[{opacity:0,transform:"translateY(14px)"},{opacity:1,transform:"none"}],{duration:260});
+    await new Promise(r=>{TUT.next=r;if(move)TUT.want=move;else if($("#tnext"))$("#tnext").onclick=()=>{SND.tick();r()}});TUT.want=null;TUT.holes=()=>[];TUT.drag=null;if(TUT.run!=me)throw"stopped";if(move)await nap(30)};
+  const rival=async(...L)=>{for(const[i,x]of L){if(!act(i,x))console.warn("tutorial",i,x);if(G.pend&&G.pend.kind=="loc")G.pend.opts=["kolbotn","miami"];sync();await settled()}};
+  const has=(s,k)=>G.p[s].board.find(u=>u.k==k);
+  (async()=>{
+    await step("This is <b>your hourglass</b>. When it runs empty, you’re out. The last player with time left wins.",{at:()=>[tPlq(0)]});
+    await step("Cards have two numbers. Bottom left is <b>attack</b>. The hourglass is <b>time</b>: the card’s health and its clock in one.",{at:()=>[tHand("amundsen")]});
+    await step("Each turn you play one card, then draw back up to three.",{do:"Drag Roald Amundsen onto the table.",pos:"top",at:()=>[tHand("amundsen")],drag:()=>[tHand("amundsen"),$("#medal")],want:x=>x.type=="play"&&G.p[0].hand[x.n]=="amundsen"});
+    await step("Glowing cards are ready to attack. You <b>can’t see how much time rival cards have left</b>, so remember when they arrived and what has hit them. This one is nearly done.",{do:"Drag Amundsen onto Freya’s Blaster.",pos:"low",at:()=>[tTok(0,"amundsen"),tTok(1,"blaster")],drag:()=>[tTok(0,"amundsen"),tTok(1,"blaster")],want:x=>x.type=="attack"&&x.from==has(0,"amundsen")?.id&&x.to==has(1,"blaster")?.id});
+    await step("You finished it off, so you <b>stole 1 time</b> from Freya. Cards never hit back when attacked.",{at:()=>[tPlq(0),tPlq(1)]});
+    await step("Harald is ready too, but a card you hold back <b>stands guard</b>: the first attack on your side must hit him, not you. When you end your turn, each of your cards loses 1 time.",{do:"Hold Harald back and end your turn.",pos:"top",at:()=>[tTok(0,"harald"),$("#end")],want:x=>x.type=="end"});
+    await settled();await rival([1,{type:"attack",from:will.id,s:0,to:harald.id}]);
+    await step("Freya had to hit Harald first. The shield marks a guard. Cards called <b>Protectors</b> always stand guard.",{pos:"top",at:()=>[tTok(0,"harald")]});
+    await rival([1,{type:"play",n:G.p[1].hand.indexOf("leonidas")}],[1,{type:"end"}],[2,{type:"play",n:G.p[2].hand.indexOf("spartacus")}],[2,{type:"end"}]);
+    await step("New round, new city. Each one bends the rules, and the player with the <b>least time</b> chooses it. That’s you.",{do:"Pick a city.",pos:"low city",at:()=>[],want:x=>x.type=="choose"});
+    await step("Cards come in three tiers: common, <b>rare</b> (purple) and <b>gold</b>. Instead of playing a card, you can <b>feed</b> it to a rarer one, which gains its time. Fed cards burn, but rivals don’t see how much time they got.",{do:"Drag Fridtjof Nansen onto Dracula.",pos:"top",at:()=>[tHand("nansen"),tTok(0,"dracula")],drag:()=>[tHand("nansen"),tTok(0,"dracula")],want:x=>x.type=="feed"&&G.p[0].hand[x.n]=="nansen"&&x.to==has(0,"dracula")?.id});
+    await step("Otto has the most time, so he wears the <b>crown</b>. Your first hit on him each turn gives you 1 time. Dracula also drinks what he takes.",{do:"Drag Dracula onto Otto’s name.",pos:"low",at:()=>[tTok(0,"dracula"),tPlq(2)],drag:()=>[tTok(0,"dracula"),tPlq(2)],want:x=>x.type=="attack"&&x.from==has(0,"dracula")?.id&&x.s==2&&!x.to});
+    await settled();G.p[0].played=false;G.p[0].known[1]=["cleopatra"];sync();
+    await step("One more card, just for practice. Some cards let you <b>peek</b> at a hand. Let’s say you did, and saw Freya’s hand. Then it’s time for a <b>Trooper</b>.",{do:"Drag the Trooper onto the table.",pos:"top",at:()=>[tHand("trooper")],drag:()=>[tHand("trooper"),$("#medal")],want:x=>x.type=="play"&&G.p[0].hand[x.n]=="trooper"});
+    await step("A Trooper searches one rival’s hand. Cards you have peeked at show next to their name: Freya is holding <b>Cleopatra</b>.",{do:"Tap Freya’s name.",pos:"low",at:()=>[tPlq(1)],want:x=>x.type=="choose"&&G.pend?.kind=="seat"&&G.pend.opts[x.n]==1});
+    await step("One of these five really is in Freya’s hand. Guess right and it’s discarded, and she loses <b>4 time</b>.",{do:"Accuse Cleopatra.",pos:"base city",at:()=>[],want:x=>x.type=="choose"&&G.pend?.kind=="lineup"&&G.pend.opts[x.n]=="cleopatra"});
+    await step("Last two things. <b>Gold cards come back</b> stronger each time their time runs out. And from round 8, or once someone falls, <b>the sands run faster</b> and everyone loses time each round.<br><br>You’re ready!",{end:1});
+    store.set("tut",1);
+  })().catch(e=>{if(e!="stopped")console.warn(e)});
+  const chk=setInterval(()=>{if(TUT.run!=me||!TUT.on)return clearInterval(chk);if(TUT.n==N&&!$("#tdone")&&!busy){const f=$(".tf",box);if(f){f.innerHTML='<button class="link" id="tdone">Menu</button><button class="btn" id="tprac">Practice match</button>';store.set("tut",1);SND.win();$("#tdone").onclick=()=>endTut();$("#tprac").onclick=()=>{endTut();practice(store.get("name")||"You")}}}},200)}
+function endTut(){TUT.on=false;TUT.run++;TUT.want=null;$("#tut")?.remove();stopTable();G=null;NET.solo=false;NET.limit=true;NET.seats=[];clearTimeout(NET.timer);busy=false;menu()}
+// only the move the tutorial is asking for goes through
+function tutSend(a){const ok=TUT.want&&TUT.want(a);if(!ok){const b=$("#tbox");SND.bad();go(b,[{transform:"none"},{transform:"translateX(-9px)"},{transform:"translateX(8px)"},{transform:"translateX(-5px)"},{transform:"none"}],{duration:340});settleAgain();return}if(act(0,a)){if(ok!="more"){TUT.want=null;sync();TUT.next()}else sync()}else settleAgain()}
+addEventListener("pointerdown",()=>TUT.down=true,true);for(const t of["pointerup","pointercancel"])addEventListener(t,()=>TUT.down=false,true);
+// ---- backup route: when two phones can't reach each other directly, sealed messages go through public MQTT relays
+const RELAYS=()=>window.RELAYS||["wss://broker.emqx.io:8084/mqtt","wss://broker.hivemq.com:8884/mqtt","wss://test.mosquitto.org:8081/"];
+const rid=()=>Array.from(crypto.getRandomValues(new Uint8Array(9)),x=>(x%36).toString(36)).join("");
+const TE=new TextEncoder(),TD=new TextDecoder(),b64=u=>{let s="";for(const x of u)s+=String.fromCharCode(x);return btoa(s)},u64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+// a very small MQTT 3.1.1 client over WebSocket, connected to every relay at once
+function mqtt(topic,onmsg){const L=[];let dead=false;
+  const str=s=>{const b=TE.encode(s);return[b.length>>8,b.length&255,...b]},pkt=(h,body)=>{const l=[];let n=body.length;do{let d=n%128;n=n>>7;if(n)d|=128;l.push(d)}while(n);const o=new Uint8Array(1+l.length+body.length);o[0]=h;o.set(l,1);o.set(body,1+l.length);return o};
+  const open=(url,k)=>{if(dead)return;let w,buf=new Uint8Array(0);const o=L[k]={up:false,rx:Date.now(),w:null};const lost=()=>{if(o.gone)return;o.gone=true;o.up=false;try{w.close()}catch{}if(!dead)setTimeout(()=>open(url,k),2500)};o.lost=lost;
+    try{w=o.w=new WebSocket(url,"mqtt")}catch{return lost()}w.binaryType="arraybuffer";w.onclose=w.onerror=lost;
+    w.onopen=()=>w.send(pkt(0x10,[...str("MQTT"),4,2,0,60,...str("chr"+rid())]));
+    w.onmessage=e=>{o.rx=Date.now();const a=new Uint8Array(e.data),j=new Uint8Array(buf.length+a.length);j.set(buf);j.set(a,buf.length);buf=j;
+      for(;;){let n=0,m=1,i=1,d;if(buf.length<2)return;do{if(i>=buf.length)return;d=buf[i++];n+=(d&127)*m;m*=128}while(d&128);if(buf.length<i+n)return;const h=buf[0]>>4,b=buf.slice(i,i+n);buf=buf.slice(i+n);
+        if(h==2){if(b[1])return lost();w.send(pkt(0x82,[0,1,...str(topic),0]))}else if(h==9)o.up=true;else if(h==3){const t=(b[0]<<8)+b[1];try{onmsg(JSON.parse(TD.decode(b.slice(2+t))))}catch{}}}}};
+  RELAYS().forEach(open);
+  const tick=setInterval(()=>L.forEach(o=>{if(o.gone)return;const q=Date.now()-o.rx;if(q>16000)o.lost();else if(o.up&&q>5000)try{o.w.send(pkt(0xC0,[]))}catch{}}),4000);
+  return{up:()=>L.some(o=>o.up),pub(t,m){const b=TE.encode(JSON.stringify(m)),s=str(t),x=new Uint8Array(s.length+b.length);x.set(s);x.set(b,s.length);const p=pkt(0x30,x);L.forEach(o=>{if(o.up&&o.w.readyState==1)try{o.w.send(p)}catch{}})},end(){dead=true;clearInterval(tick);L.forEach(o=>{try{o.w.close()}catch{}})}}}
+// one sealed, ordered, resent-until-confirmed line; looks like a PeerJS connection to the rest of the game
+const EC={name:"ECDH",namedCurve:"P-256"},newKeys=async()=>{const k=await crypto.subtle.generateKey(EC,false,["deriveKey"]);return{k:k.privateKey,p:b64(new Uint8Array(await crypto.subtle.exportKey("raw",k.publicKey)))}};
+const shared=async(k,p)=>crypto.subtle.deriveKey({name:"ECDH",public:await crypto.subtle.importKey("raw",u64(p),EC,false,[])},k,{name:"AES-GCM",length:256},false,["encrypt","decrypt"]);
+function line(key,put,onend){const f={},un=new Map,early=new Map;let out=0,got=0;const c={open:false,metadata:null,relay:true,on(e,g){(f[e]=f[e]||[]).push(g)},emit(e,x){(f[e]||[]).forEach(g=>g(x))},
+    send(d){if(!c.dead){const m={n:++out,d};un.set(out,{m,at:Date.now()});seal(m)}},
+    close(){if(c.dead)return;seal({x:1});c.stop()},stop(){if(c.dead)return;c.dead=true;c.open=false;clearInterval(t);onend&&onend();c.emit("close")},
+    async take(s){let m;try{const u=u64(s);m=JSON.parse(TD.decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:u.slice(0,12)},key,u.slice(12))))}catch{return}if(c.dead)return;if(m.x)return c.stop();for(const n of un.keys())if(n<=m.a)un.delete(n);if(!m.n)return;if(m.n>got)early.set(m.n,m.d);const L=[];while(early.has(got+1)){got++;L.push(early.get(got));early.delete(got)}seal({});for(const d of L)c.first?c.first(d):c.emit("data",d)}};
+  const seal=async m=>{const iv=crypto.getRandomValues(new Uint8Array(12)),x=new Uint8Array(await crypto.subtle.encrypt({name:"AES-GCM",iv},key,TE.encode(JSON.stringify({...m,a:got})))),o=new Uint8Array(12+x.length);o.set(iv);o.set(x,12);put(b64(o))};
+  const t=setInterval(()=>{let k=0;for(const u of un.values())if(Date.now()-u.at>1500&&k++<8){u.at=Date.now();seal(u.m)}},500);return c}
+const TOP=code=>"chronoception3/"+code+"/";
+let RH=null;
+function relayHost(){if(!window.crypto||!crypto.subtle)return;if(RH){if(RH.code==NET.code)return;RH.m.end()}const code=NET.code,S_=new Map,r=RH={code};r.m=mqtt(TOP(code)+"host",async m=>{if(RH!=r||typeof m.i!="string")return;let s=S_.get(m.i);
+    if(m.k){if(!s){if(S_.size>40)return;S_.set(m.i,s={});const k=await newKeys();s.p=k.p;const c=s.c=line(await shared(k.k,m.k),x=>r.m.pub(TOP(code)+m.i,{c:x}));c.first=d=>{c.first=null;c.metadata=d.m||{};c.open=true;welcome(c);c.emit("open")}}if(s.c&&!s.c.dead)r.m.pub(TOP(code)+m.i,{k:s.p})}
+    else if(m.c&&s&&s.c)s.c.take(m.c)})}
+const relayUp=()=>!!RH&&RH.code==NET.code&&RH.m.up();
+// guest side: returns a way to give up
+function relayJoin(code,meta,wire){if(!window.crypto||!crypto.subtle)return()=>{};const id=rid();let c=null,busy_=false,off=false,keys=null,knock;const end=()=>{off=true;clearInterval(knock);setTimeout(()=>m.end(),400)};
+  const m=mqtt(TOP(code)+id,async x=>{if(off)return;if(x.k&&keys&&!busy_){busy_=true;clearInterval(knock);const key=await shared(keys.k,x.k);if(off)return;c=line(key,s=>m.pub(TOP(code)+"host",{i:id,c:s}),end);wire(c);c.send({m:meta});c.open=true;c.emit("open")}else if(x.c&&c)c.take(x.c)});
+  newKeys().then(k=>{keys=k;const hi=()=>m.up()&&m.pub(TOP(code)+"host",{i:id,k:k.p});knock=setInterval(hi,700)});return()=>{if(c)c.close();else end()}}
 // ---- playing together. The host's phone runs the rules; everyone else sends moves and receives their own view.
 const NET={me:0,host:false,solo:false,code:"",peer:null,seats:[],conn:null,timer:null,limit:true,at:0,gid:1};
 const PRE="chronoception3-",popt=()=>window.PEER_OPTS||{};
 const netMsg=t=>{$("#net").textContent=t||""};
 const token=()=>{let t=null;try{t=sessionStorage.getItem("chrono_tok");if(!t){t=Math.random().toString(36).slice(2)+Date.now().toString(36);sessionStorage.setItem("chrono_tok",t)}}catch{}t=t||store.get("tok")||Math.random().toString(36).slice(2);store.set("tok",t);return t};
-function send(a){if(NET.solo||NET.host){if(act(0,a))sync();else settleAgain()}else if(NET.conn&&NET.conn.open)NET.conn.send({a});else netMsg("Reconnecting…")}
+function send(a){if(TUT.on)return tutSend(a);if(NET.solo||NET.host){if(act(0,a))sync();else settleAgain()}else if(NET.conn&&NET.conn.open)NET.conn.send({a});else netMsg("Reconnecting…")}
 const settleAgain=()=>{if(S&&!busy)settle(S)};
 function sync(){NET.at=Date.now();G.p.forEach((p,i)=>{const s=NET.seats[i];p.away=!!(s&&!s.bot&&i&&!live(s));p.gone=!!(s&&(s.bot||p.away))});NET.seats.forEach((s,i)=>{if(i&&!s.bot&&live(s))s.c.send({v:view(i)})});const v=view(0);G.ev=[];push(v);if(NET.host)store.set("host",{G,code:NET.code,seats:NET.seats.map(s=>({name:s.name,tok:s.tok,bot:s.bot})),at:Date.now(),limit:NET.limit});later()}
 const live=s=>s.c&&s.c.open&&Date.now()-(s.seen||0)<12000;
 function mover(){return G.pend?G.pend.s:G.turn}
 // computers, missing players and the turn clock all run from here
-function later(){clearTimeout(NET.timer);if(!G||G.win!==null)return;const i=mover(),s=NET.seats[i],gone=s.bot||(i&&!live(s)),step=()=>{if(busy||Q.length){NET.timer=setTimeout(step,120);return}if(!G||G.win!==null)return;
+function later(){clearTimeout(NET.timer);if(TUT.on||!G||G.win!==null)return;const i=mover(),s=NET.seats[i],gone=s.bot||(i&&!live(s)),step=()=>{if(busy||Q.length){NET.timer=setTimeout(step,120);return}if(!G||G.win!==null)return;
     if(idle()){if(act(G.turn,{type:"end"}))sync();return}
     if(gone){if(bot(i))sync();return}
     const lim=G.pend&&G.pend.kind=="loc"?25e3:75e3,left=lim-(Date.now()-NET.at);if(NET.limit&&!NET.solo&&left<=0){if(bot(i))sync();return}
@@ -553,10 +643,14 @@ function picked(p){if(NET.solo){newGame(NET.seats.map(s=>s.name),[p]);G.p[0].nam
 function tryStart(){if(G&&G.win===null)return;if(NET.seats.some(s=>!s.bot&&!s.picks&&(s==NET.seats[0]||live(s))))return;newGame(NET.seats.map(s=>s.name),NET.seats.map(s=>s.picks));sync()}
 function again(){G=null;NET.gid++;NET.seats.forEach((s,i)=>{s.picks=null;if(i&&!s.bot&&live(s))s.c.send({draft:i,gid:NET.gid})});draft()}
 // ---- host
-function host(name){if(NET.peer)try{NET.peer.destroy()}catch{}NET.host=true;NET.me=0;NET.seats=[{name}];NET.code=Array.from({length:4},()=>"ABCDEFGHJKLMNPQRSTUVWXYZ"[rnd(24)]).join("");say2("Setting up your game…");openHost(lobby)}
-function openHost(ready){const p=NET.peer=new Peer(PRE+NET.code,popt());const slow=setTimeout(()=>{if(ready==lobby&&p==NET.peer){p.destroy();NET.host=false;say2("No connection. Check your internet and try again.")}},12000);p.on("open",()=>{clearTimeout(slow);netMsg("");ready&&ready();ready=null});p.on("connection",welcome);p.on("disconnected",()=>setTimeout(()=>{if(!p.destroyed)try{p.reconnect()}catch{}},1500));
-  p.on("error",e=>{if(e.type=="unavailable-id"){if(ready&&ready!=lobby){netMsg("Reopening your game…");setTimeout(()=>{p.destroy();openHost(ready)},3000)}else{NET.code=Array.from({length:4},()=>"ABCDEFGHJKLMNPQRSTUVWXYZ"[rnd(24)]).join("");p.destroy();openHost(ready)}}else if(scr=="menu")say2(e.type=="network"||e.type=="server-error"?"No connection. Check your internet and try again.":"That didn’t work ("+e.type+"). Try again.")})}
-function resumeHost(r){NET.host=true;NET.code=r.code;NET.limit=r.limit;NET.seats=r.seats;G=r.G;G.ev=[];say2("Reopening your game…");openHost(()=>{scr="";sync()})}
+const newCode=()=>Array.from({length:4},()=>"ABCDEFGHJKLMNPQRSTUVWXYZ"[rnd(24)]).join("");
+function host(name){if(NET.peer)try{NET.peer.destroy()}catch{}NET.host=true;NET.me=0;NET.seats=[{name}];NET.code=newCode();say2("Setting up your game…");openHost(lobby,true)}
+function openHost(ready,fresh){let up=false,tried=false;const go_=()=>{if(up)return;up=true;clearTimeout(slow);netMsg("");ready()};
+  const relay=()=>{if(tried)return;tried=true;relayHost();const t=Date.now(),w=setInterval(()=>{if(up)clearInterval(w);else if(relayUp()){clearInterval(w);go_()}else if(fresh&&Date.now()-t>9000){clearInterval(w);p.destroy();NET.host=false;say2("No connection. Check your internet and try again.")}},250)};
+  const p=NET.peer=new Peer(PRE+NET.code,popt()),slow=setTimeout(relay,fresh?6000:10);
+  p.on("open",()=>{relayHost();go_()});p.on("connection",welcome);p.on("disconnected",()=>setTimeout(()=>{if(!p.destroyed)try{p.reconnect()}catch{}},1500));
+  p.on("error",e=>{if(e.type=="unavailable-id"){clearTimeout(slow);if(fresh&&!up&&!tried){NET.code=newCode();p.destroy();openHost(ready,true)}else{if(!up)netMsg("Reopening your game…");if(!tried)relay();setTimeout(()=>{if(p!=NET.peer)return;p.destroy();openHost(go_,false)},3000)}}else if(!up)relay()})}
+function resumeHost(r){NET.host=true;NET.code=r.code;NET.limit=r.limit;NET.seats=r.seats;G=r.G;G.ev=[];say2("Reopening your game…");openHost(()=>{scr="";sync()},false)}
 function welcome(c){c.on("open",()=>{const m=c.metadata||{},old=NET.seats.findIndex((s,i)=>i&&s.tok&&s.tok==m.tok);
     if(old>0){const s=NET.seats[old];s.c=c;s.seen=Date.now();bind(c,s);if(G&&G.win===null){c.send({v:{...view(old),ev:[]}})}else if(NET.started)c.send({draft:old,gid:NET.gid});else lobby();if(G)sync();return}
     if(NET.started||NET.seats.length>4){c.send({no:NET.started?"That game has already started.":"That game is full."});setTimeout(()=>c.close(),600);return}
@@ -571,12 +665,17 @@ function lobby(){if(NET.started)return;const link=location.protocol.startsWith("
 const awake=async()=>{try{const w=await navigator.wakeLock.request("screen");document.addEventListener("visibilitychange",()=>{if(!document.hidden)navigator.wakeLock.request("screen").catch(()=>{})},{once:true})}catch{}};
 // ---- guest
 function join(code,name){if(!/^[A-Z]{4}$/.test(code)){say2("Enter the four-letter code from your friend’s screen.");return}NET.code=code;NET.name=name;say2("Looking for the game…");dial()}
-function dial(){if(NET.dialing)return;if(!NET.host&&NET.gid===1&&!NET.conn)NET.gid=0;NET.dialing=true;clearTimeout(NET.redo);const old=NET.peer;if(old)try{old.destroy()}catch{}const p=NET.peer=new Peer(popt());let done=false;const again_=why=>{if(done||p!=NET.peer)return;done=true;NET.dialing=false;try{p.destroy()}catch{}if(scr=="menu"){say2(why);NET.code="";return}netMsg("Connection lost. Reconnecting…");NET.redo=setTimeout(dial,2500)};
-  const guard=setTimeout(()=>again_("No answer. Check the code, and that your friend’s game is still open."),14000);
-  p.on("open",()=>{const c=NET.conn=p.connect(PRE+NET.code,{reliable:true,metadata:{name:NET.name,tok:token()}});c.on("open",()=>{clearTimeout(guard);NET.dialing=false;NET.heard=Date.now();netMsg("");store.set("guest",{code:NET.code,name:NET.name,at:Date.now()});if(scr=="menu")show("wait",`<div class="wrap" style="margin:auto;text-align:center"><h2 style="font-size:34px;color:#fff1c8">You’re in</h2><p class="note">Waiting for the host to start the game.</p></div>`);awake()});
-    c.on("data",d=>{NET.heard=Date.now();if(d.no){done=true;NET.dialing=false;NET.code="";store.set("guest",null);menu();say2(d.no);return}if(d.draft!==undefined){if(NET.gid==d.gid&&NET.picks)c.send({picks:NET.picks});else if(NET.gid!=d.gid||scr!="draft"){NET.gid=d.gid;NET.picks=null;draft()}}if(d.v)push(d.v)});
-    c.on("close",()=>{if(NET.conn==c)again_("The game closed.")})});
-  p.on("error",e=>{clearTimeout(guard);again_(e.type=="peer-unavailable"?"No game with that code. Check it with your friend.":"No connection. Check your internet and try again.")})}
-setInterval(()=>{const c=NET.conn;if(!c||NET.host||!NET.code)return;if(c.open){c.send({ping:1});if(Date.now()-NET.heard>13000){try{c.close()}catch{}NET.dialing=false;dial()}}else if(!NET.dialing&&scr!="menu")dial()},3000);
+function dial(){if(NET.dialing)return;if(!NET.host&&NET.gid===1&&!NET.conn)NET.gid=0;NET.dialing=true;clearTimeout(NET.redo);if(NET.drop)NET.drop();
+  const run=NET.run=(NET.run||0)+1,meta={name:NET.name,tok:token()};let done=false,relayed=false,p=null,quit=null,t1,t2,why="No answer. Check the code, and that your friend’s game is still open.";
+  const drop=NET.drop=()=>{clearTimeout(t1);clearTimeout(t2);if(p)try{p.destroy()}catch{}if(quit)quit()};
+  const again_=w=>{if(done||run!=NET.run)return;done=true;NET.dialing=false;drop();if(scr=="menu"){say2(w);NET.code="";return}netMsg("Connection lost. Reconnecting…");NET.redo=setTimeout(dial,2500)};
+  const wire=c=>{NET.conn=c;c.on("open",()=>{if(done||run!=NET.run)return;clearTimeout(t1);clearTimeout(t2);NET.dialing=false;NET.relay=!!c.relay;NET.heard=Date.now();netMsg("");store.set("guest",{code:NET.code,name:NET.name,at:Date.now()});if(scr=="menu")show("wait",`<div class="wrap" style="margin:auto;text-align:center"><h2 style="font-size:34px;color:#fff1c8">You’re in</h2><p class="note">Waiting for the host to start the game.</p></div>`);awake()});
+    c.on("data",d=>{if(done||run!=NET.run)return;NET.heard=Date.now();if(d.no){done=true;NET.dialing=false;NET.code="";store.set("guest",null);menu();say2(d.no);return}if(d.draft!==undefined){if(NET.gid==d.gid&&NET.picks)c.send({picks:NET.picks});else if(NET.gid!=d.gid||scr!="draft"){NET.gid=d.gid;NET.picks=null;draft()}}if(d.v)push(d.v)});
+    c.on("close",()=>{if(NET.conn==c)again_("The game closed.")})};
+  const relay=()=>{if(done||relayed||run!=NET.run)return;relayed=true;clearTimeout(t1);NET.conn=null;if(p)try{p.destroy()}catch{}if(scr=="menu")say2("Trying another route…");quit=relayJoin(NET.code,meta,wire);t2=setTimeout(()=>again_(why),12000)};
+  if(NET.relay)return relay();
+  t1=setTimeout(relay,6000);p=NET.peer=new Peer(popt());p.on("open",()=>{if(!relayed)wire(p.connect(PRE+NET.code,{reliable:true,metadata:meta}))});
+  p.on("error",e=>{if(relayed)return;if(NET.conn&&NET.conn.open)return again_("The game closed.");why=e.type=="peer-unavailable"?"No game with that code. Check it with your friend.":"No connection. Check your internet and try again.";relay()})}
+setInterval(()=>{const c=NET.conn;if(!c||NET.host||!NET.code)return;if(c.open){c.send({ping:1});if(Date.now()-NET.heard>13000){NET.conn=null;try{c.close()}catch{}NET.dialing=false;dial()}}else if(!NET.dialing&&scr!="menu")dial()},3000);
 FX.size();setBg(pickOne(Object.keys(LOC)));menu();
 </script></body></html>
